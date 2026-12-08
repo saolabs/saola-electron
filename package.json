@@ -1,6 +1,6 @@
 {
   "name": "@saolabs/electron",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Saola in an Electron shell: serves a sao-dist build from app://saola and keeps login tokens in safeStorage",
   "license": "MIT",
   "repository": { "type": "git", "url": "git+https://github.com/saolabs/saola-electron.git" },

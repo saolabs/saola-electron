@@ -14,6 +14,17 @@ startSaolaApp({ dist: path.join(__dirname, 'dist') });
 npm install -D electron electron-builder @saolabs/electron
 ```
 
+A project with `"type": "module"` in `package.json` (what `saola:add` sets) writes the main script as ESM, or names it `main.cjs`:
+
+```js
+// main.js (ESM)
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { startSaolaApp } from '@saolabs/electron';
+
+startSaolaApp({ dist: path.join(path.dirname(fileURLToPath(import.meta.url)), 'dist') });
+```
+
 ## What it does
 
 - Serves `dist` from `app://saola` — a real origin your API can allow in CORS (a `file://` page has the origin `null`, which no API should trust).
