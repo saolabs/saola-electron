@@ -1,0 +1,18 @@
+{
+  "name": "@saolabs/electron",
+  "version": "0.1.0",
+  "description": "Saola in an Electron shell: serves a sao-dist build from app://saola and keeps login tokens in safeStorage",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/saolabs/saola-electron.git" },
+  "keywords": ["saola", "electron", "safeStorage", "auth", "spa"],
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./preload": "./preload.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["index.js", "preload.js", "lib", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "peerDependencies": { "electron": ">=30" },
+  "scripts": { "test": "node --test" }
+}
